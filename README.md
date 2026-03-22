@@ -87,15 +87,15 @@ Open Jupyter Notebook and execute the notebooks **in order**:
 jupyter notebook
 ```
 
-1. **01-DSA-Cria-Topico-Kafka.ipynb** — Creates the Kafka topic `dsa-p6-crypto-topic`.
-2. **02-DSA-Kafka-Producer.ipynb** — Connects to the [CoinCap API](https://coincap.io/), fetches the top 10 cryptocurrencies, and publishes them to Kafka every 15 seconds.
-3. **03-DSA-Kafka-Consumer.ipynb** — Consumes messages from Kafka and inserts the records into MongoDB.
-4. **04-DSA-DataViz.ipynb** — Queries MongoDB and generates price charts per cryptocurrency.
+1. **01-create_kafka_topic.ipynb** — Creates the Kafka topic `dsa-p6-crypto-topic`.
+2. **02-kafka_roducer.ipynb** — Connects to the [CoinCap API](https://coincap.io/), fetches the top 10 cryptocurrencies, and publishes them to Kafka every 15 seconds.
+3. **03-kafka_consumer.ipynb** — Consumes messages from Kafka and inserts the records into MongoDB.
+4. **04-dataviz.ipynb** — Queries MongoDB and generates price charts per cryptocurrency.
 
 ### 4. Launch the Streamlit Dashboard
 
 ```bash
-streamlit run dsa-projeto6-app.py
+streamlit run streamlit_config.py
 ```
 
 The dashboard provides:

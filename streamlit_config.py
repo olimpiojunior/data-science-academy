@@ -1,4 +1,4 @@
-# Projeto 6 - Monitoramento de Criptomoedas em Tempo Real com Kafka, MongoDB e Streamlit
+# Monitoramento de Criptomoedas em Tempo Real com Kafka, MongoDB e Streamlit
 
 # Imports
 import streamlit as st
